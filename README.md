@@ -1,11 +1,17 @@
-# FastOrder Web — Landing Page (Sección 5.1)
+# Nano's Artesanal Food — Sistema Web de Gestión de Pedidos y de Despacho
 
-Estructura para abrir en Visual Studio Code:
-- `index.html`: HTML semántico, Bootstrap 5 (navbar, cards, grid, table) y formulario con validaciones nativas.
-- `assets/css/main.css`: paleta coherente, buen contraste y modelo de caja.
-- `assets/img/`: recursos gráficos con texto alternativo (`alt`).
+Landing page informativa y base de presentación para el proyecto académico **Nano's Artesanal Food** (enfoque de captura de pedidos y validación de direcciones de despacho), construida con HTML5, Bootstrap 5 y CSS propio, publicada en GitHub Pages.
 
-Publicación en GitHub Pages:
-1. Sube `index.html` y `assets/` a la rama `main` de tu repositorio.
-2. En GitHub: **Settings → Pages → Build and deployment → Branch: main / /(root)**.
-3. Copia la URL generada y agrégala en tu informe PDF.
+## Integrantes del equipo
+- **Julio Alvarado**
+- **Juan Quiguango**
+
+## Cómo ejecutarlo o abrirlo
+
+### Opción 1: Ver en línea (GitHub Pages)
+- Abre: `https://jfdquiguangodel.github.io/nano/`
+
+### Opción 2: Abrir en local con Visual Studio Code
+1. Clona o descarga el repositorio:
+   ```bash
+   git clone [https://github.com/jfdquiguangodel/nano.git]
